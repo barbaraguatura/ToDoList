@@ -1,0 +1,190 @@
+/* Reset básico */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Fundo */
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(to bottom,#920069,#7E00CC);
+}
+
+/* Caixa principal */
+.caixa{
+    width:700px;
+    background:#e7c3df;
+    padding:40px 60px;
+    border-radius:25px;
+}
+
+/* Título */
+h2{
+    text-align:center;
+    font-size:52px;
+    color:white;
+    margin-bottom:30px;
+    font-style:italic;
+}
+
+/* Grupos */
+.campo-grupo{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+/* Labels */
+label{
+    font-size:18px;
+    font-weight:bold;
+    color:#222;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:15px 20px;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    background:#eeeeee;
+    font-size:18px;
+}
+
+/* Placeholder */
+input::placeholder{
+    color:#8b8b8b;
+}
+
+/* Botão adicionar */
+.adicionar{
+    width:250px;
+    margin:10px auto;
+    padding:12px;
+    border-radius:30px;
+    border:3px solid #7E00CC;
+    background:#d1009f;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.adicionar:hover{
+    transform:scale(1.05);
+}
+
+/* Tabela */
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+    background:#f3f3f3;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+th{
+    background:#d1009f;
+    color:white;
+    padding:14px;
+    font-size:18px;
+}
+
+td{
+    padding:14px;
+    text-align:center;
+    font-size:17px;
+}
+
+tr:nth-child(even){
+    background:#ececec;
+}
+
+/* Botão apagar */
+td button{
+    background:none;
+    border:none;
+    color:red;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* Botão gerar orçamento */
+.gerar{
+    margin-top:30px;
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#d1009f;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+    border:3px solid #7E00CC;
+    cursor:pointer;
+}
+
+.gerar:hover{
+    transform:scale(1.03);
+}
+
+/* Caixa orçamento */
+#orcamento{
+    margin-top:30px;
+    background:#eeeeee;
+    padding:25px;
+    border-radius:20px;
+}
+
+#orcamento h3{
+    color:#222;
+    margin-bottom:15px;
+}
+
+#conteudo-orcamento p{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+#total-final{
+    margin-top:15px;
+    color:#d1009f;
+}
+
+/* Responsivo */
+@media(max-width:768px){
+
+    .caixa{
+        width:95%;
+        padding:30px;
+    }
+
+    h2{
+        font-size:40px;
+    }
+
+    .adicionar{
+        width:100%;
+    }
+
+}
+
+#urgencias {
+    margin-top:30px;
+    background:#eeeeee;
+    padding:25px;
+    border-radius:20px;
+    font-size:18px;
+}
